@@ -61,8 +61,8 @@ class Character implements Fighter {
     enemy.receiveDamage(this._strength);
   }
 
-   // Special attack method for the Character
-   special(enemy: Fighter): void {
+  // Special attack method for the Character
+  special(enemy: Fighter): void {
     enemy.receiveDamage(this.strength * 2);
   }
 
