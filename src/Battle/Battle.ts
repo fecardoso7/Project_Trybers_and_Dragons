@@ -1,12 +1,19 @@
-// import Fighter from '../Fighter';
+// Import the Fighter class
+import Fighter from '../Fighter';
 
-// abstract class Battle {
-//   constructor(protected player: Fighter) { }
+// Define the Battle abstract class
+abstract class Battle {
+  // Protected property to store the player instance
+  protected player: Fighter;
 
-//   // Should return 1 if player wins, -1 otherwise
-//   fight(): number {
-//     return this.player.lifePoints === -1 ? -1 : 1;
-//   }
-// }
+  // Constructor accepting a Fighter instance as a parameter
+  constructor(player: Fighter) {
+    this.player = player;
+  }
 
-// export default Battle;
+  // Abstract method to be implemented by subclasses
+  abstract startBattle(): number;
+}
+
+// Export the Battle abstract class
+export default Battle;
