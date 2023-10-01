@@ -1,6 +1,6 @@
-// Abstract class representing a Race
-abstract class Race {
-  // Private fields for name and dexterity
+// Abstract class representing a race in the game
+export default abstract class Race {
+  // Properties for name and dexterity
   private _name: string;
   private _dexterity: number;
 
@@ -10,24 +10,21 @@ abstract class Race {
     this._dexterity = dexterity;
   }
 
-  // Getter for retrieving the name
-  public get name() {
+  // Getter method for name property
+  get name(): string {
     return this._name;
   }
 
-  // Getter for retrieving the dexterity
-  public get dexterity() {
+  // Getter method for dexterity property
+  get dexterity(): number {
     return this._dexterity;
   }
 
-  // Abstract method to get the maximum life points for a race
+  // Abstract method to be implemented by subclasses for max life points
   abstract get maxLifePoints(): number;
 
-  // Static method for creating instances of different races (to be implemented in subclasses)
-  static createdRacesInstances() {
+  // Static method to create instances of races, to be implemented by subclasses
+  static createdRacesInstances(): number {
     throw new Error('Not implemented');
   }
 }
-
-// Export the Race class as the default export
-export default Race;

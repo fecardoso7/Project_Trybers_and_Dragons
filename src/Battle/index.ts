@@ -1,3 +1,5 @@
-// import Battle from './Battle';
+// Import the Battle class for handling battles in the game
+import Battle from './Battle';
 
-// export default Battle;
+// Export the Battle class as the default export
+export default Battle;
